@@ -1,0 +1,4 @@
+# Install in the cloned repository's active virtual environment
+pytest==7.4.0
+pytest-cov
+pytest-html==3.2.0
